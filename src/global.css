@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; margin: 0; }
+body { min-width: 320px; background: #080b14; color: #f3f6fc; }
+button { font: inherit; }
+:focus-visible { outline-color: #c9e6ff; }
+::selection { background: #a9c8ee55; }
