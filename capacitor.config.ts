@@ -4,7 +4,6 @@ const config: CapacitorConfig = {
   appId: "com.stepkly.neondash",
   appName: "Neon Dash",
   webDir: "dist",
-  bundledWebRuntime: false,
   backgroundColor: "#080b14",
 };
 
