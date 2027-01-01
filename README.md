@@ -1,20 +1,24 @@
 # Neon Dash
 
-Original rhythm-platformer prototype maintained in Floot.
+Original rhythm-platformer prototype built with React, Vite and Capacitor.
 
-## Current snapshot
-This repository contains the current application page, Liquid Glass styling, shared theme tokens, and the Button component copied from the Floot project.
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-## Runtime
-This is a source snapshot from a Floot-managed project, not yet a standalone package. Floot supplies the application shell, routing, global CSS setup, and preinstalled dependencies. A conventional app scaffold and matching dependency/configuration files are still needed to run it independently.
+## Build Android debug APK
+```bash
+npm install
+npm run android:debug
+```
+The APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
-## Prototype scope
-- Fixed-step 120 Hz cube simulation
-- Three test levels
-- Keyboard and pointer/tap input
-- Progress, attempts, restart, and level selection
-- Practice-mode toggle is UI-only; checkpoints are not implemented
-- Other movement modes are selectors only; their physics are not implemented
-- Spacing check is heuristic, not a full reachability validator
+GitHub Actions builds an installable debug APK on relevant pushes to `main` or when manually started from the Actions tab. Download the `neon-dash-debug-apk` artifact from a successful run.
 
-The prototype has not yet been fully validated for level completion or collision edge cases.
+## Current prototype limitations
+- Three test levels; level geometry has not passed exhaustive playability validation.
+- Cube mode has gameplay; the other movement modes are visual selectors only.
+- Practice mode is a UI toggle; checkpoint behavior is not implemented.
+- This is a debug build for direct testing, not a Play Store release. A release build requires signing credentials and store preparation.
